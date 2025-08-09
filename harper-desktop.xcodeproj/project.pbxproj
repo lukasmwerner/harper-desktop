@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		80A7044A2E39602F005452B6 /* HarperSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 80A704492E39602F005452B6 /* HarperSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		80A704362E3955FA005452B6 /* harper-desktop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "harper-desktop.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				80A7044A2E39602F005452B6 /* HarperSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = "harper-desktop";
 			packageProductDependencies = (
+				80A704492E39602F005452B6 /* HarperSwift */,
 			);
 			productName = "harper-desktop";
 			productReference = 80A704362E3955FA005452B6 /* harper-desktop.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 80A7042D2E3955FA005452B6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				80A704482E39602F005452B6 /* XCLocalSwiftPackageReference "../harper-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 80A704372E3955FA005452B6 /* Products */;
 			projectDirPath = "";
@@ -321,6 +330,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		80A704482E39602F005452B6 /* XCLocalSwiftPackageReference "../harper-swift" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../harper-swift";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		80A704492E39602F005452B6 /* HarperSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HarperSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 80A7042E2E3955FA005452B6 /* Project object */;
 }
